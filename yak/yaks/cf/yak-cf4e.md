@@ -52,3 +52,13 @@ That makes perfect sense to me. As long as the player can deal with chapter mark
 picked up
 
 Decision: one file per side with chapters. Chapters are now both in the JSON index (the player's) and embedded in side.m4a as MP4 chapters; ffprobe -show_chapters on a demo build lists both segments with titles.
+
+#### 2026-12-24T22:42:44Z
+
+*kroq-lead*
+
+Verified on the real build: all four sides in [build/web/](code:build/web/) (441 MB), served by `npx http-server` (range requests).
+
+- Four side tabs load from `sides.json`. `#t1a/7` opened on segment 7, Shake the Disease, at 17:56 with its album art. Clicking row 12 seeked to 35:02 (Suburbia), and the hash followed (`#t1a/12`).
+- Titles and albums drop catalog suffixes ("(2011 Remaster)", "[2008 Remaster]", "(Deluxe)").
+- Not checked: a phone or Safari, and a hosted deploy.
