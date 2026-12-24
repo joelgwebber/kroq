@@ -45,7 +45,7 @@ edit-fetch progress: fetched 15 Tidal 7" edits/alternates to `~/Music/kroq/track
 
 *edit-fetch*
 
-edit-fetch summary (commit 5ae86d9, `sources/tracks.yaml` only, 17 entries appended: 16 fetched, 1 unavailable; album entries untouched). Not pushed.
+edit-fetch summary (commit [5ae86d9](commit:5ae86d9), `sources/tracks.yaml` only, 17 entries appended: 16 fetched, 1 unavailable; album entries untouched). Not pushed.
 
 Tape 1 Side A (album total 56:45)
 | song | chosen (id) | dur | saved vs album |
