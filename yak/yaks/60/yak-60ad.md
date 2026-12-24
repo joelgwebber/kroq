@@ -1,7 +1,7 @@
 ---
 id: yak-60ad
 title: Fetch tracks and radio samples
-status: shaving
+status: shorn
 type: task
 priority: 3
 created: '2026-12-24T20:00:38Z'
@@ -36,3 +36,15 @@ Split: [yak-7223](/yak/yaks/72/yak-7223.md) (archive.org) and [yak-aa29](/yak/ya
 *kroq-lead*
 
 All fetchers done: archive.yaml (55 fetched, 1 needs-human: 3.6 GB Video One original), web.yaml (33 fetched, 3 unavailable: tribe-and-stickers promo, Super Stores ad, Jed 'what the hell' drop), tracks.yaml (87 songs incl. 7-inch edits, 2 unavailable). About 12 GB in ~/Music/kroq. Evidence: tools/kroq.py sources lists every entry; fetchers checked each file and image exists.
+
+#### 2026-12-24T21:28:00Z
+
+*kroq-lead · kind: move · from: shaving · to: shorn · thread: ksQQZHGbyGrdS1GeIU6gRfDfqZLOAMo5E5IBxBCA0aLJyrhJPreUvVwLftHG*
+
+moved: shaving -> shorn
+
+#### 2026-12-24T21:28:00Z
+
+*kroq-lead · kind: change · section: none*
+
+No user-facing change.
