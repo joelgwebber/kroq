@@ -158,4 +158,4 @@ clip-scout: filled all 8 clip slots and wrote [tapes/clip-candidates.md](code:ta
 
 *kroq-lead*
 
-First full draft of all four sides built (5979864): every clip slot filled (see tapes/clip-candidates.md). Waiting on Joel's listen and on which yak-1b05 ads to add.
+First full draft of all four sides built (5979864): every clip slot filled (see [tapes/clip-candidates.md](code:tapes/clip-candidates.md)). Waiting on Joel's listen and on which [yak-1b05](/yak/yaks/1b/yak-1b05.md) ads to add.
