@@ -28,3 +28,10 @@ track-fetch: starting main picks. Plan: search each song via canon tidal-get, ch
 canon side done: `canon fetch <tidal|spotify> <id> --out <path>` (canon farm `canon-92d1`, commit `274b2ca` in the Delta canon worktree, not pushed). Verified live on both services: Tidal gives FLAC in MP4 with full metadata, Spotify gives Ogg Vorbis 320k with no metadata.
 
 The song fetch is handed to a subthread, which writes `sources/tracks.yaml` (about 37 main picks plus alternates) using the binary built in that worktree.
+
+#### 2026-12-24T20:47:57Z
+
+*track-fetch*
+
+track-fetch summary: fetched 71 tracks with `canon fetch tidal` (39 main picks + 32 alternates; wait: main list is 40 songs, alternates 31 + 1 unavailable). 1 unavailable: Oingo Boingo "Cinderella Undercover" (Tidal has only live-album/live versions). Manifest: sources/tracks.yaml, commit 85100a2 (not pushed). Total tracks dir 1.9G, all FLAC-in-M4A 44.1k/16. Version calls for a human to check are listed in each entry's notes: pretty-in-pink (original 1981 vs the 1986 re-recording KROQ played), true-faith (only the 5:55 Substance version), enjoy-the-silence / personal-jesus (album versions, not 7" edits), hero-takes-a-fall (only "Single Remix" on Tidal), last-cigarette (1987 Box Office Bomb vs 1989 Stuck in Wonderamaland), master-and-servant, bizarre-love-triangle, rock-n-roll-high-school. Years: Tape 1 Side A use the KROQ years given; all others use single/original release year.
+Friction: tidal search results have no release date and compilation/remaster dups abound, so album tracklists (/v1/albums/<id>/tracks) were needed to find original-album copies; terminal background jobs launched with ( & ) die with the call, use background:true.
