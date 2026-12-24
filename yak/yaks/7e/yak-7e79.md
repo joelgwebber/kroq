@@ -88,3 +88,9 @@ Unavailable: Just Another Day 7" short version (3:56, MCA-52726). Not on Tidal; 
 Verdict: 7" edits alone do not reach 40:00 (side A -7:01, side B -6:25 vs album). Remaining gap per side is 9:44 and 6:40. Needs dropping songs or DJ-style early fades as well (option 2/3 in the earlier ask). Biggest remaining items: A: Killing Moon 5:48, Dazzle 3:38 chosen, Just Another Day 5:12, Shake the Disease 4:48; B: Lips Like Sugar 4:52, Ball and Chain 4:40.
 
 Friction: Tidal's duration labels were not enough to tell a 7" from a remaster, so I checked Discogs/hitparade pages for several (HSIN 3:41, Dazzle 3:38/3:41, True Faith 4:10, Oh L'amour 3:06, Head Over Heels credit). Not verified against a 7" listing: Suburbia, Ball and Chain, Pretty in Pink 1986 length. Homebrew yt-dlp failed the n-challenge (deno error); the nightly yt-dlp_macos worked from the scratch dir. Dazzle is a lossy opus rip (YouTube stream, not re-encoded).
+
+#### 2026-12-24T21:00:15Z
+
+*kroq-lead*
+
+Joel (in chat): use the 7-inch edits where findable, plus the 1986 Pretty in Pink and the single remixes. Fetched in 5ae86d9; Tape 1 is still 9:44 (A) and 6:40 (B) over a 40:00 song budget.
