@@ -94,3 +94,16 @@ Friction: Tidal's duration labels were not enough to tell a 7" from a remaster, 
 *kroq-lead*
 
 Joel (in chat): use the 7-inch edits where findable, plus the 1986 Pretty in Pink and the single remixes. Fetched in 5ae86d9; Tape 1 is still 9:44 (A) and 6:40 (B) over a 40:00 song budget.
+
+#### 2026-12-24T21:00:15Z
+
+*kroq-lead · kind: ask · needs: human*
+
+asked: needs human
+
+The 7" edits leave Tape 1 over budget (40:00 of songs per side, with about 5 minutes left for clips): Side A runs 49:44 and Side B 46:40. Proposal, using Tape 2's spare room:
+
+1. Side A: move Dramarama "Anything, Anything" (3:26) to Tape 2 Side B, the Loveline side, where a local band fits. Drop Oingo Boingo "Just Another Day" (5:12); the side keeps the Boingo promo, and Boingo is on Side B with "We Close Our Eyes". Side A comes to 41:06, and early fades on two outros close the rest.
+2. Side B: move Social Distortion "Ball and Chain" (4:40) to Tape 2 Side A, since Rodney played Social D and that side has 20 minutes free. Drop Echo & the Bunnymen "Lips Like Sugar" (4:52); Echo already opens Side A. Side B comes to 37:08, which leaves room for a longer Kevin & Bean clip.
+
+OK as is, or would you rather drop different songs?
