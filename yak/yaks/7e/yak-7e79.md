@@ -9,7 +9,6 @@ depends_on:
 - yak-7223
 tags:
 - media
-needs: agent
 ---
 
 #### 2026-12-24T20:48:47Z
@@ -113,3 +112,11 @@ OK as is, or would you rather drop different songs?
 *Joel Webber · kind: answer · needs: agent*
 
 Great, that sounds like a plan to me!
+
+#### 2026-12-24T21:27:49Z
+
+*kroq-lead · kind: pickup*
+
+picked up
+
+Plan approved; writing the four side specs.
