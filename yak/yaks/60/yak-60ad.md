@@ -30,3 +30,9 @@ Decision: media lives outside the repo, in `$KROQ_MEDIA` (default `~/Music/kroq`
 - Fetch keeps original bytes; trimming and normalising belong to the build ([yak-41d2](/yak/yaks/41/yak-41d2.md)).
 
 Split: [yak-7223](/yak/yaks/72/yak-7223.md) (archive.org) and [yak-aa29](/yak/yaks/aa/yak-aa29.md) (YouTube and other sites) go to subthreads; songs come through canon in [yak-bf78](/yak/yaks/bf/yak-bf78.md).
+
+#### 2026-12-24T21:27:59Z
+
+*kroq-lead*
+
+All fetchers done: archive.yaml (55 fetched, 1 needs-human: 3.6 GB Video One original), web.yaml (33 fetched, 3 unavailable: tribe-and-stickers promo, Super Stores ad, Jed 'what the hell' drop), tracks.yaml (87 songs incl. 7-inch edits, 2 unavailable). About 12 GB in ~/Music/kroq. Evidence: tools/kroq.py sources lists every entry; fetchers checked each file and image exists.
