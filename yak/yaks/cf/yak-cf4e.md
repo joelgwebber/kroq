@@ -1,7 +1,7 @@
 ---
 id: yak-cf4e
 title: Web player
-status: shaving
+status: shorn
 type: task
 priority: 3
 created: '2026-12-24T20:21:59Z'
@@ -62,3 +62,15 @@ Verified on the real build: all four sides in [build/web/](code:build/web/) (441
 - Four side tabs load from `sides.json`. `#t1a/7` opened on segment 7, Shake the Disease, at 17:56 with its album art. Clicking row 12 seeked to 35:02 (Suburbia), and the hash followed (`#t1a/12`).
 - Titles and albums drop catalog suffixes ("(2011 Remaster)", "[2008 Remaster]", "(Deluxe)").
 - Not checked: a phone or Safari, and a hosted deploy.
+
+#### 2026-12-24T22:42:45Z
+
+*kroq-lead · kind: move · from: shaving · to: shorn · thread: ksQQZHGbyGrdS1GeIU6gRfDfqZLOAMo5E5IBxBCA0aLJyrhJPreUvVwLftHG*
+
+moved: shaving -> shorn
+
+#### 2026-12-24T22:42:45Z
+
+*kroq-lead · kind: change*
+
+A static web player for the tapes: side tabs, chapters, art, deep links; each side also carries embedded MP4 chapters
