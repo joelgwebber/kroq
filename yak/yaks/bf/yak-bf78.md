@@ -35,3 +35,9 @@ The song fetch is handed to a subthread, which writes `sources/tracks.yaml` (abo
 
 track-fetch summary: fetched 71 tracks with `canon fetch tidal` (39 main picks + 32 alternates; wait: main list is 40 songs, alternates 31 + 1 unavailable). 1 unavailable: Oingo Boingo "Cinderella Undercover" (Tidal has only live-album/live versions). Manifest: sources/tracks.yaml, commit [85100a2](commit:85100a2) (not pushed). Total tracks dir 1.9G, all FLAC-in-M4A 44.1k/16. Version calls for a human to check are listed in each entry's notes: pretty-in-pink (original 1981 vs the 1986 re-recording KROQ played), true-faith (only the 5:55 Substance version), enjoy-the-silence / personal-jesus (album versions, not 7" edits), hero-takes-a-fall (only "Single Remix" on Tidal), last-cigarette (1987 Box Office Bomb vs 1989 Stuck in Wonderamaland), master-and-servant, bizarre-love-triangle, rock-n-roll-high-school. Years: Tape 1 Side A use the KROQ years given; all others use single/original release year.
 Friction: tidal search results have no release date and compilation/remaster dups abound, so album tracklists (/v1/albums/<id>/tracks) were needed to find original-album copies; terminal background jobs launched with ( & ) die with the call, use background:true.
+
+#### 2026-12-24T20:48:02Z
+
+*track-fetch*
+
+Correction to the summary above: counts are 40 main + 31 alternates = 71 fetched, plus 1 unavailable alternate (Cinderella Undercover); 72 manifest entries. Commit: [85100a2](commit:85100a2).
