@@ -5,7 +5,6 @@ status: shaving
 type: task
 priority: 3
 created: '2026-12-24T20:21:59Z'
-needs: agent
 ---
 
 Create a simple HTML/js player UI that lets anyone navigate the tapes, listen to tracks, and associated images with them (eg, for album art, images related to ads and promos, and so forth).
@@ -45,3 +44,11 @@ The player streams each side as **one file**, with segments as chapters, rather 
 *Joel Webber · kind: answer · needs: agent*
 
 That makes perfect sense to me. As long as the player can deal with chapter markers, either embedded in the file (if such a thing is possible with whatever format / container we're using), or externalized.
+
+#### 2026-12-24T20:52:45Z
+
+*kroq-lead · kind: pickup*
+
+picked up
+
+Decision: one file per side with chapters. Chapters are now both in the JSON index (the player's) and embedded in side.m4a as MP4 chapters; ffprobe -show_chapters on a demo build lists both segments with titles.
