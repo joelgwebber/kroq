@@ -16,3 +16,16 @@ Rather than being interactive, we can just do it like a "build" step, though it 
 *kroq-lead · kind: move · from: hairy · to: shaving · thread: ksQQZHGbyGrdS1GeIU6gRfDfqZLOAMo5E5IBxBCA0aLJyrhJPreUvVwLftHG*
 
 moved: hairy -> shaving
+
+#### 2026-12-24T20:37:56Z
+
+*kroq-lead*
+
+First cut of the editing stack: [tools/kroq.py](code:tools/kroq.py), spec format in [tapes/README.md](code:tapes/README.md).
+
+- Python 3 + PyYAML + ffmpeg 9; no other dependencies.
+- Per-segment render (trim, EQ, EBU R128 loudness match to -16 LUFS by default, gain, fades) cached by a hash of its shape; sides are laid out with `overlap` (crossfade, talk-over, or a gap when negative) and summed through a limiter.
+- `build` writes `side.flac` for line-out; `--from/--to` writes `preview.flac` (with `--play`); `--web` writes one AAC side file, per-segment cuts and a JSON index for the player.
+- Smoke test on two canon-fetched tracks with a 3 s crossfade: segment lufs measured -13.9 / -12.2, gains applied, total 38.98 s, cuts 17.0 + 21.98 s sum to the side, partial build and `check` work.
+
+Not yet: real tape specs (waiting on sources), a full-side listen.
