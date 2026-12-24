@@ -1,7 +1,7 @@
 ---
 id: yak-bf78
 title: Use `canon` to fetch tracks from Tidal/Spotify
-status: shaving
+status: shorn
 type: task
 priority: 3
 created: '2026-12-24T20:17:04Z'
@@ -51,3 +51,15 @@ Summary: [sources/tracks.yaml](code:sources/tracks.yaml) has 72 songs; 71 fetche
 - All 40 main picks; 31 of 32 alternates. Unavailable: Oingo Boingo "Cinderella Undercover" (Tidal has only live versions).
 - Version calls for Joel to check are in each entry's `notes`; the big one is Pretty in Pink: the original 1981 recording was fetched, but KROQ in 1986 most likely played the 1986 re-recording (Tidal `1149532`).
 - Evidence: `tools/kroq.py sources --kind track` lists 71 `fetched` entries; every `file` and `image` exists (checked by the fetch thread).
+
+#### 2026-12-24T20:48:25Z
+
+*kroq-lead · kind: move · from: shaving · to: shorn · thread: ksQQZHGbyGrdS1GeIU6gRfDfqZLOAMo5E5IBxBCA0aLJyrhJPreUvVwLftHG*
+
+moved: shaving -> shorn
+
+#### 2026-12-24T20:48:25Z
+
+*kroq-lead · kind: change*
+
+Tape songs fetched from Tidal as lossless files, via `canon fetch`
