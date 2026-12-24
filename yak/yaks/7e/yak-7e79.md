@@ -125,7 +125,7 @@ Plan approved; writing the four side specs.
 
 *clip-scout*
 
-clip-scout: DJ clips picked for every slot, commit 9b497aa (not pushed). Details and ranked alternatives in `tapes/clip-candidates.md`; every pick below was cut with ffmpeg and re-transcribed (whisper-large-v3-turbo) so the edges don't clip words.
+clip-scout: DJ clips picked for every slot, commit [9b497aa](commit:9b497aa) (not pushed). Details and ranked alternatives in `tapes/clip-candidates.md`; every pick below was cut with ffmpeg and re-transcribed (whisper-large-v3-turbo) so the edges don't clip words.
 
 | slot | source / id | in–out | dur | quote |
 | --- | --- | --- | --- | --- |
