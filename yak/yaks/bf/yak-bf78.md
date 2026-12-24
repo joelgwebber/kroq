@@ -41,3 +41,13 @@ Friction: tidal search results have no release date and compilation/remaster dup
 *track-fetch*
 
 Correction to the summary above: counts are 40 main + 31 alternates = 71 fetched, plus 1 unavailable alternate (Cinderella Undercover); 72 manifest entries. Commit: [85100a2](commit:85100a2).
+
+#### 2026-12-24T20:48:25Z
+
+*kroq-lead*
+
+Summary: [sources/tracks.yaml](code:sources/tracks.yaml) has 72 songs; 71 fetched as lossless FLAC (44.1 kHz/16-bit, in M4A) with album art, 1.9 GB in `~/Music/kroq/tracks`.
+
+- All 40 main picks; 31 of 32 alternates. Unavailable: Oingo Boingo "Cinderella Undercover" (Tidal has only live versions).
+- Version calls for Joel to check are in each entry's `notes`; the big one is Pretty in Pink: the original 1981 recording was fetched, but KROQ in 1986 most likely played the 1986 re-recording (Tidal `1149532`).
+- Evidence: `tools/kroq.py sources --kind track` lists 71 `fetched` entries; every `file` and `image` exists (checked by the fetch thread).
