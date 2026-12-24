@@ -120,3 +120,30 @@ Great, that sounds like a plan to me!
 picked up
 
 Plan approved; writing the four side specs.
+
+#### 2026-12-24T22:18:25Z
+
+*clip-scout*
+
+clip-scout: DJ clips picked for every slot, commit 9b497aa (not pushed). Details and ranked alternatives in `tapes/clip-candidates.md`; every pick below was cut with ffmpeg and re-transcribed (whisper-large-v3-turbo) so the edges don't clip words.
+
+| slot | source / id | in–out | dur | quote |
+| --- | --- | --- | --- | --- |
+| T1A open | freddie-snakeskin-1984-04 `freddie-id-1984` | 35:47.8–36:05.9 | 18.1 | "You're listening to 106.7 KROQ FM. I'm Freddy Snakeskin… 578-1067… the You Say It, We Try and Play department" |
+| T1A mid | blade-dusty-1985-11 `blade-jed-1985` | 5:52.55–6:18.9 | 26.4 | Blade: "…listening to Jed every day… That, of course, was K-Rock. And the DJ that called him at home was none other than Jed the Fish." |
+| T1B open | dusty-poorman-1987-01 `dusty-poorman-1987` | 36:16.6–36:42.2 | 25.6 | "…black lipstick… I thought it was a mustache… it's KROQ FM, Pasadena, Los Angeles, the rock of the 80s and 90s." |
+| T1B mid | blade-doc-on-the-roq-1988-03 `blade-morrissey-1988` | 15:32.4–15:51.35 | 19.0 | "There he goes, Mr. Morrissey at K-Rock… 8:24 right now… Depeche Mode and Tears for Fears and Midnight Oil." |
+| T2A open | rodney-on-the-roq-1990-12-09 `rodney-open-1990` | 18:19.2–18:39.9 | 20.7 | "It's Rodney on the Rock… 106.7, the world-famous K-Rock… then it's time for Loveline." |
+| T2A mid | strawberry-switchblade-rodney-1985-02 `rodney-strawberry-1985` | 4:07.1–4:33.2 | 26.1 | "Hello, Jill. You're on Los Angeles radio, KROQ… We've had a lot of snow." |
+| T2A pre-Cambodia | biafra-rodney-on-the-roq-1982-01-10 `rodney-cambodia-1982` | 6:41.9–6:51.7 | 9.8 | Rodney: "…let's go to one of your earlier singles… Holiday in Cambodia, and then we'll get some new stuff." |
+| T2B open | hitchcock-loveline-1989-04-24-06 `hitchcock-open-1989` | 0:00.0–0:19.5 | 19.5 | Poorman: "KROQ, we're back with Robyn Hitchcock… the K-Rock Jam Session… Robyn Hitchcock in the K-Rock studio." |
+
+`tools/kroq.py check`: t1a 42:55.1, t1b 39:06.1, t2a 30:07.6, t2b 36:56.3 (all under 45:00). Nothing built.
+
+Things the parent should know:
+- No talk-overs were applied (overlap stays 0.3 everywhere). Best talk-over finds are in the candidates file: Rodney introducing We Got the Beat (rodney-gogos-1980-03-30 44:23.3–44:41.8, estimate overlap ~4–5 s, fade_in 0 on the song, needs ear tuning), Robert Smith's ID into Just Like Heaven (jj-jackson-1987-08-pt2 11:34.2–11:41.0), "Depeche Mode, Shake the Disease on K-Rock" (kroq-year-end-countdown-1985-12-31 48:23.5–48:29.1).
+- "Loveline" is never said in the Hitchcock recording (it's the Poorman show); the T2A open clip is the one that says it.
+- The T2A Biafra lead-in is only 9.8 s (the only spot in the show naming the song).
+- The 1984 Freddie clip mentions area code 818, which started Nov 1984, so the "Apr 1984" label is probably off.
+- Transcript segment start times after music are often 6–15 s early; trust word timestamps, not `tools/kroq.py grep` times.
+- Nobody has listened to the cuts; speakers were identified from transcripts and context.
