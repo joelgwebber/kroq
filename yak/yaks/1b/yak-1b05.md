@@ -1,7 +1,7 @@
 ---
 id: yak-1b05
 title: Some more ads & promos to look into
-status: hairy
+status: shaving
 type: task
 priority: 3
 created: '2026-12-24T21:55:23Z'
@@ -16,3 +16,9 @@ From Alicia's friend Tracy, when asked about other iconic ads & promos:
 > -Adee Plumbing….Adee Do!
 > Sit n Sleep 
 > Shadoe Stevens had some good ones. Federated for Fred Rated
+
+#### 2026-12-24T21:59:43Z
+
+*ads-fetch · kind: move · from: hairy · to: shaving · thread: ksQQZHGbyGrdS1GeIU6gRfDfqZLOAMq-iZIBxBCA0aLJyrhJPreUvVwLftHG*
+
+moved: hairy -> shaving
