@@ -20,3 +20,11 @@ moved: hairy -> shaving
 *track-fetch*
 
 track-fetch: starting main picks. Plan: search each song via canon tidal-get, choose original studio versions, fetch, ffprobe, write sources/tracks.yaml.
+
+#### 2026-12-24T20:39:41Z
+
+*kroq-lead*
+
+canon side done: `canon fetch <tidal|spotify> <id> --out <path>` (canon farm `canon-92d1`, commit `274b2ca` in the Delta canon worktree, not pushed). Verified live on both services: Tidal gives FLAC in MP4 with full metadata, Spotify gives Ogg Vorbis 320k with no metadata.
+
+The song fetch is handed to a subthread, which writes `sources/tracks.yaml` (about 37 main picks plus alternates) using the binary built in that worktree.
