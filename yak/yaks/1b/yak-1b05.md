@@ -1,7 +1,7 @@
 ---
 id: yak-1b05
 title: Some more ads & promos to look into
-status: shaving
+status: shorn
 type: task
 priority: 3
 created: '2026-12-24T21:55:23Z'
@@ -37,3 +37,15 @@ Per idea:
 6 Adee: Y_Fj4drcDW0, _BVXPL7JHXM (1985), E10tTozjxmA (audio weak).
 7 Sit 'n Sleep: partial. 1994 and 1998 spots with the tag line, 2007 Irwin spot; no 1980s found (unavailable entry).
 8 Federated/Fred Rated: 19 entries incl. compilations 9N8AzoDzQhM (465s), EPw9A8-X9_E (1982 XETV), dCj17a9qgGw, QgnkssUEqjU. Skipped 73-min compilation 2rAhLIEfrnU/MFw9Q9k5KV0 (size).
+
+#### 2026-12-24T22:20:42Z
+
+*ads-fetch · kind: move · from: shaving · to: shorn · thread: ksQQZHGbyGrdS1GeIU6gRfDfqZLOAMq-iZIBxBCA0aLJyrhJPreUvVwLftHG*
+
+moved: shaving -> shorn
+
+#### 2026-12-24T22:20:42Z
+
+*ads-fetch · kind: change · section: none*
+
+No user-facing change.
