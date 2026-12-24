@@ -9,7 +9,7 @@ depends_on:
 - yak-7223
 tags:
 - media
-needs: human
+needs: agent
 ---
 
 #### 2026-12-24T20:48:47Z
@@ -107,3 +107,9 @@ The 7" edits leave Tape 1 over budget (40:00 of songs per side, with about 5 min
 2. Side B: move Social Distortion "Ball and Chain" (4:40) to Tape 2 Side A, since Rodney played Social D and that side has 20 minutes free. Drop Echo & the Bunnymen "Lips Like Sugar" (4:52); Echo already opens Side A. Side B comes to 37:08, which leaves room for a longer Kevin & Bean clip.
 
 OK as is, or would you rather drop different songs?
+
+#### 2026-12-24T21:27:19Z
+
+*Joel Webber · kind: answer · needs: agent*
+
+Great, that sounds like a plan to me!
