@@ -5,7 +5,7 @@ status: shaving
 type: task
 priority: 3
 created: '2026-12-24T20:21:59Z'
-needs: human
+needs: agent
 ---
 
 Create a simple HTML/js player UI that lets anyone navigate the tapes, listen to tracks, and associated images with them (eg, for album art, images related to ads and promos, and so forth).
@@ -39,3 +39,9 @@ The player streams each side as **one file**, with segments as chapters, rather 
 - Why I lean this way: crossfades and DJ talk-overs stay exactly as built. Separate AAC files leave small gaps at every boundary, because of encoder padding, unless the player stitches them in Web Audio, which is more code and touchier on iOS. Seeking a single file is a plain HTTP range request, which every static host handles.
 - The per-segment files are still built and offered as downloads next to each segment.
 - The alternative: play the per-segment files back to back through Web Audio for gapless playback. That's doable if you'd rather serve small files, for example because of a host limit on file size.
+
+#### 2026-12-24T20:48:56Z
+
+*Joel Webber · kind: answer · needs: agent*
+
+That makes perfect sense to me. As long as the player can deal with chapter markers, either embedded in the file (if such a thing is possible with whatever format / container we're using), or externalized.
