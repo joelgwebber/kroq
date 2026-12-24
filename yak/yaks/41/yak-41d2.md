@@ -38,3 +38,18 @@ Added `transcribe` and `grep` to [tools/kroq.py](code:tools/kroq.py): on-device 
 
 - Speed on the M4 Max: about 85x real time (90 min of aircheck in about 65 s). All 80 non-song sources (about 50 hours) are transcribed.
 - First real side build ([tapes/t1b.yaml](code:tapes/t1b.yaml)): integrated -16.0 LUFS, true peak -3.0 dBFS, 1.5 min cold.
+
+#### 2026-12-24T22:42:45Z
+
+*kroq-lead*
+
+All four sides build end to end from [tapes/](code:tapes/) with `tools/kroq.py build tapes/<side>.yaml --web`.
+
+```text
+t1a 42:44  I: -16.0 LUFS  true peak -0.9 dBFS
+t1b 39:10  I: -16.0 LUFS  true peak -3.0 dBFS
+t2a 29:54  I: -16.0 LUFS  true peak -1.8 dBFS
+t2b 36:55  I: -16.0 LUFS  true peak -0.6 dBFS
+```
+
+The limiter ceiling is now -1 dBFS. Joel hasn't listened yet; tuning in/out points and gains is spec editing ([yak-7e79](/yak/yaks/7e/yak-7e79.md)), not tool work.
