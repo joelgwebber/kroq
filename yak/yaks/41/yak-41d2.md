@@ -29,3 +29,12 @@ First cut of the editing stack: [tools/kroq.py](code:tools/kroq.py), spec format
 - Smoke test on two canon-fetched tracks with a 3 s crossfade: segment lufs measured -13.9 / -12.2, gains applied, total 38.98 s, cuts 17.0 + 21.98 s sum to the side, partial build and `check` work.
 
 Not yet: real tape specs (waiting on sources), a full-side listen.
+
+#### 2026-12-24T22:13:43Z
+
+*kroq-lead*
+
+Added `transcribe` and `grep` to [tools/kroq.py](code:tools/kroq.py): on-device mlx-whisper (`large-v3-turbo`, installed with `uv tool install mlx-whisper`) writes `<media>/transcripts/<id>.json`, and `grep` searches them with timestamps.
+
+- Speed on the M4 Max: about 85x real time (90 min of aircheck in about 65 s). All 80 non-song sources (about 50 hours) are transcribed.
+- First real side build ([tapes/t1b.yaml](code:tapes/t1b.yaml)): integrated -16.0 LUFS, true peak -3.0 dBFS, 1.5 min cold.
