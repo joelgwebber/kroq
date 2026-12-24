@@ -1,7 +1,7 @@
 ---
 id: yak-aa29
 title: Fetch YouTube and other web sources
-status: shaving
+status: shorn
 type: task
 priority: 3
 created: '2026-12-24T20:30:00Z'
@@ -35,3 +35,15 @@ Unavailable: Super Stores car stereo ad (no match), Jed the Fish "what the hell"
 kroqjingles.com scouting: WordPress/Elementor site, players are AudioIgniter playlists (?audioigniter_playlist_id=N; JSON with direct mp3 under /Audio Files/KROQ/). 70s/early-80s page: 10 players (1972 AM opening day, Great Simulcast AM promos, FM birth 1973-11-16, 70s jingles #1-3 + combined, ROQ of the 80s jingles+IDs [fetched], Future Rock 1981-03-08 [137 MB mp3, not fetched]). 80s off-air page: 47 Mixcloud embeds (Retro Radio Joe, stevie-nics), 1981-1988 (Jed/Danny Elfman 7/81, Freddie Snakeskin 7/2/81, Sam Freeze 7/26/82 x4, Dusty Street 8/15/83 x3, 12/31/83, 1984 Mason/Wild Bill/Snakeskin/Sam Freeze, 1985-88 sets). YouTube page: ~85 embeds (promos, airchexx, interviews). Also KMET pages. Mixcloud not fetched (scouting only).
 
 Friction: Homebrew yt-dlp 2026.10.26 fails n-challenge (deno) and cannot fetch k9_chXd9Q10 (SABR-only); nightly 2026.12.22 (in scratch, not installed) works. Two clips 403 on default format selection; explicit -f 136+140 worked. airchexx.com returns Wix 404; Wayback has page+mp3. sightmap browser start dropped a .sightmap/ dir in the repo (removed).
+
+#### 2026-12-24T20:43:10Z
+
+*web-fetch · kind: move · from: shaving · to: shorn · thread: ksQQZHGbyGrdS1GeIU6gRfDfqZLOAMpIj5IBxBCA0aLJyrhJPreUvVwLftHG*
+
+moved: shaving -> shorn
+
+#### 2026-12-24T20:43:10Z
+
+*web-fetch · kind: change · section: none*
+
+No user-facing change.
