@@ -1,7 +1,7 @@
 ---
 id: yak-41d2
 title: Local editing stack
-status: shaving
+status: shorn
 type: task
 priority: 3
 created: '2026-12-24T20:26:02Z'
@@ -53,3 +53,15 @@ t2b 36:55  I: -16.0 LUFS  true peak -0.6 dBFS
 ```
 
 The limiter ceiling is now -1 dBFS. Joel hasn't listened yet; tuning in/out points and gains is spec editing ([yak-7e79](/yak/yaks/7e/yak-7e79.md)), not tool work.
+
+#### 2026-12-24T22:42:46Z
+
+*kroq-lead · kind: move · from: shaving · to: shorn · thread: ksQQZHGbyGrdS1GeIU6gRfDfqZLOAMo5E5IBxBCA0aLJyrhJPreUvVwLftHG*
+
+moved: shaving -> shorn
+
+#### 2026-12-24T22:42:46Z
+
+*kroq-lead · kind: change*
+
+`tools/kroq.py` builds tape sides from YAML: line-out FLAC, partial previews, web export, transcript search
