@@ -74,3 +74,9 @@ moved: shaving -> shorn
 *kroq-lead · kind: change*
 
 A static web player for the tapes: side tabs, chapters, art, deep links; each side also carries embedded MP4 chapters
+
+#### 2026-12-25T23:20:00Z
+
+*kroq-lead*
+
+Round 3 (Joel's notes): fixed-height deck (232 px whatever plays; titles and lines clipped), art letterboxed, DJ clips show period KROQ logos instead of the set thumbnails (one was an unknown woman), listener captions replace manifest notes (notes never reach the web now), 2B renamed Mexican Radio. R2 media refreshed; j15r c2e29ed pushed, but Netlify hadn't deployed it 22 min later. QR cards: tools/qrcard.py, two 46x58 mm cards linking #t1a and #t2a, decoded back to the right URLs with zxing.
