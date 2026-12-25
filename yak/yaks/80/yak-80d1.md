@@ -7,6 +7,7 @@ priority: 3
 created: '2026-12-25T06:56:19Z'
 tags:
 - web
+needs: human
 ---
 
 #### 2026-12-25T06:57:31Z
@@ -34,3 +35,11 @@ Built: kroq main 38ec898 (player media_base + noindex/no-referrer meta, 'publish
 *deploy-scout*
 
 Verified: hugo --logLevel warn prints no WARN/ERROR; build output of kroq-player vs main differs only by the new m/ directory (diff -rq); git diff --stat main = netlify.toml + 6 files under static/m/. hugo server (port 1399) with media base pointed at the local media server via a transparent logging forwarder to :8643 (to see statuses): side loaded (readyState 4, 2637 s), 17 chapters listed, art loaded, 'GET /t1a/side.m4a Range=bytes=0- -> 206', clicking chapter 6 seeked to 859.4 s and issued 'Range=bytes=21331968- -> 206', Next went to chapter 7 with another 206, real click on play advanced currentTime 1116->1127 s. Not verified locally: netlify.toml headers (Hugo server ignores them; check with curl -I on a deploy preview), real R2 behaviour.
+
+#### 2026-12-25T07:01:10Z
+
+*deploy-scout · kind: ask · needs: human*
+
+asked: needs human
+
+Decisions for Joel (nothing has been pushed/uploaded/created). 1) AUDIO HOST: recommend Cloudflare R2 on a custom domain media.j15r.com (j15r.com DNS is already on Cloudflare; ~466 MB = $0, 10 GB free, egress free, range+Content-Disposition documented). Alternatives: Netlify (no: >10 MB files unsupported by CDN, credits pause the whole site), B2+CF, S3+CloudFront. OK to use R2? 2) GATE: recommend unguessable path /m/<128-bit>/ + noindex meta + X-Robots-Tag (done) with random audio prefix; Cloudflare Access (free, 50 users, email OTP) on j15r.com/m/* and media.j15r.com only if a leaked link would matter. Which? 3) PATH/DOMAIN: keep the proposed slugs (page /m/a6a0eafaedbafc1f7647c1e9f82e1401/, media https://media.j15r.com/0adec78d946fccdfb3dd7357364847f6/) or choose your own (re-run kroq.py publish; rename the dir)? Use media.j15r.com? 4) Also: j15r repo is private so the slug in git is fine; rotate if it ever opens. Do not merge kroq-player to main before the audio is uploaded (page would load but not play). 5) Include the ~210 MB of per-segment download files, or drop them?
