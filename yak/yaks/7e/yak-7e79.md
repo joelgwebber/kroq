@@ -159,3 +159,9 @@ clip-scout: filled all 8 clip slots and wrote [tapes/clip-candidates.md](code:ta
 *kroq-lead*
 
 First full draft of all four sides built (5979864): every clip slot filled (see [tapes/clip-candidates.md](code:tapes/clip-candidates.md)). Waiting on Joel's listen and on which [yak-1b05](/yak/yaks/1b/yak-1b05.md) ads to add.
+
+#### 2026-12-25T07:22:33Z
+
+*kroq-lead*
+
+Round 2 from Joel's listen: The Killing Jar replaces Peek-a-Boo; Social D songs split on 2A; ads in the gaps (Toyota of Orange, Pete Ellis, Adee, Crazy Gideon, Cal 1988 on 2B); Wild Bill fades on 'Los Angeles'. Sides: 43:56 / 40:22 / 34:29 / 41:31.
