@@ -1,7 +1,7 @@
 ---
 id: yak-80d1
 title: Publish the web player on j15r.com
-status: shaving
+status: shorn
 type: task
 priority: 3
 created: '2026-12-25T06:56:19Z'
@@ -63,3 +63,15 @@ Live at `https://j15r.com/m/a6a0eafaedbafc1f7647c1e9f82e1401/`. Audio and art co
   - The page served by `hugo server` played `t1a` from R2; a fresh load of `#t2b/6` seeked to 567 s (Mexican Radio) with its art.
   - After the deploy: `j15r.com` returns 200 with `x-robots-tag: noindex, nofollow, noarchive` and `referrer-policy: no-referrer`; `robots.txt` doesn't mention `/m/`.
 - j15r `main`, fast-forwarded and pushed: ef5fa67..262cc72.
+
+#### 2026-12-25T07:49:39Z
+
+*kroq-lead · kind: move · from: shaving · to: shorn · thread: ksQQZHGbyGrdS1GeIU6gRfDfqZLOAMo5E5IBxBCA0aLJyrhJPreUvVwLftHG*
+
+moved: shaving -> shorn
+
+#### 2026-12-25T07:49:39Z
+
+*kroq-lead · kind: change*
+
+The mixtape player is published, unlisted, on j15r.com with audio on Cloudflare R2
