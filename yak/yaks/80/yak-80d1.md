@@ -28,3 +28,9 @@ Findings so far: (1) build/web/ lives in the parent checkout (/Users/joel/src/kr
 *deploy-scout*
 
 Built: kroq main 38ec898 (player media_base + noindex/no-referrer meta, 'publish' command, README); j15r branch kroq-player 3dd8bf8 (static/m/<slug>/ staged with media_base https://media.j15r.com/<media-slug>/, netlify.toml [[headers]] for /m/* with X-Robots-Tag + Referrer-Policy). Nothing pushed, uploaded or created. Slugs are random 128-bit hex, proposals only.
+
+#### 2026-12-25T07:01:09Z
+
+*deploy-scout*
+
+Verified: hugo --logLevel warn prints no WARN/ERROR; build output of kroq-player vs main differs only by the new m/ directory (diff -rq); git diff --stat main = netlify.toml + 6 files under static/m/. hugo server (port 1399) with media base pointed at the local media server via a transparent logging forwarder to :8643 (to see statuses): side loaded (readyState 4, 2637 s), 17 chapters listed, art loaded, 'GET /t1a/side.m4a Range=bytes=0- -> 206', clicking chapter 6 seeked to 859.4 s and issued 'Range=bytes=21331968- -> 206', Next went to chapter 7 with another 206, real click on play advanced currentTime 1116->1127 s. Not verified locally: netlify.toml headers (Hugo server ignores them; check with curl -I on a deploy preview), real R2 behaviour.
