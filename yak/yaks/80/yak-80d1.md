@@ -14,3 +14,9 @@ tags:
 *deploy-scout · kind: move · from: hairy · to: shaving · thread: ksQQZHGbyGrdS1GeIU6gRfDfqZLOAMtfy5IBxBCA0aLJyrhJPreUvVwLftHG*
 
 moved: hairy -> shaving
+
+#### 2026-12-25T06:57:32Z
+
+*deploy-scout*
+
+Findings so far: (1) build/web/ lives in the parent checkout (/Users/joel/src/kroq/build/web, ~460 MB: ~240 MB side.m4a x4 + ~210 MB per-segment downloads + 4.5 MB images); this worktree has none, so publish takes --src. (2) j15r repo is PRIVATE on GitHub, so a secret path committed there is not public; rotate it if the repo ever opens. (3) j15r.com DNS is on Cloudflare (NS burt/dara.ns.cloudflare.com), proxied in front of Netlify, registrar Squarespace; so a media.j15r.com custom domain on R2 needs no DNS migration. (4) live /robots.txt is Hugo's default 'User-agent: *' (enableRobotsTXT=true, no static/robots.txt); listing a secret path in robots.txt would publish it, so use X-Robots-Tag + meta instead. (5) Delegated host/gating research to a scout thread.
