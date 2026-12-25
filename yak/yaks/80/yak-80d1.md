@@ -43,3 +43,9 @@ Verified: hugo --logLevel warn prints no WARN/ERROR; build output of kroq-player
 asked: needs human
 
 Decisions for Joel (nothing has been pushed/uploaded/created). 1) AUDIO HOST: recommend Cloudflare R2 on a custom domain media.j15r.com (j15r.com DNS is already on Cloudflare; ~466 MB = $0, 10 GB free, egress free, range+Content-Disposition documented). Alternatives: Netlify (no: >10 MB files unsupported by CDN, credits pause the whole site), B2+CF, S3+CloudFront. OK to use R2? 2) GATE: recommend unguessable path /m/<128-bit>/ + noindex meta + X-Robots-Tag (done) with random audio prefix; Cloudflare Access (free, 50 users, email OTP) on j15r.com/m/* and media.j15r.com only if a leaked link would matter. Which? 3) PATH/DOMAIN: keep the proposed slugs (page /m/a6a0eafaedbafc1f7647c1e9f82e1401/, media https://media.j15r.com/0adec78d946fccdfb3dd7357364847f6/) or choose your own (re-run kroq.py publish; rename the dir)? Use media.j15r.com? 4) Also: j15r repo is private so the slug in git is fine; rotate if it ever opens. Do not merge kroq-player to main before the audio is uploaded (page would load but not play). 5) Include the ~210 MB of per-segment download files, or drop them?
+
+#### 2026-12-25T07:22:32Z
+
+*kroq-lead*
+
+Joel (in chat): R2 on media.j15r.com, the secret path is enough, keep the generated names, drop the download links. Restaged the fresh build on j15r branch kroq-player (87aa784; hugo clean, 7 files vs main). Waiting on Joel to create the R2 bucket, custom domain and rclone remote.
