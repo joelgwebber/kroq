@@ -22,3 +22,9 @@ moved: hairy -> shaving
 Findings so far: (1) build/web/ lives in the parent checkout (/Users/joel/src/kroq/build/web, ~460 MB: ~240 MB side.m4a x4 + ~210 MB per-segment downloads + 4.5 MB images); this worktree has none, so publish takes --src. (2) j15r repo is PRIVATE on GitHub, so a secret path committed there is not public; rotate it if the repo ever opens. (3) j15r.com DNS is on Cloudflare (NS burt/dara.ns.cloudflare.com), proxied in front of Netlify, registrar Squarespace; so a media.j15r.com custom domain on R2 needs no DNS migration. (4) live /robots.txt is Hugo's default 'User-agent: *' (enableRobotsTXT=true, no static/robots.txt); listing a secret path in robots.txt would publish it, so use X-Robots-Tag + meta instead. (5) Delegated host/gating research to a scout thread.
 
 ![player](yak-80d1/player.png)
+
+#### 2026-12-25T07:01:09Z
+
+*deploy-scout*
+
+Built: kroq main 38ec898 (player media_base + noindex/no-referrer meta, 'publish' command, README); j15r branch kroq-player 3dd8bf8 (static/m/<slug>/ staged with media_base https://media.j15r.com/<media-slug>/, netlify.toml [[headers]] for /m/* with X-Robots-Tag + Referrer-Policy). Nothing pushed, uploaded or created. Slugs are random 128-bit hex, proposals only.
