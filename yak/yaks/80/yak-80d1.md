@@ -49,3 +49,17 @@ Decisions for Joel (nothing has been pushed/uploaded/created). 1) AUDIO HOST: re
 *kroq-lead*
 
 Joel (in chat): R2 on media.j15r.com, the secret path is enough, keep the generated names, drop the download links. Restaged the fresh build on j15r branch kroq-player (87aa784; hugo clean, 7 files vs main). Waiting on Joel to create the R2 bucket, custom domain and rclone remote.
+
+#### 2026-12-25T07:49:39Z
+
+*kroq-lead*
+
+Live at `https://j15r.com/m/a6a0eafaedbafc1f7647c1e9f82e1401/`. Audio and art come from R2 at `https://media.j15r.com/0adec78d946fccdfb3dd7357364847f6/`.
+
+- Upload: 74 objects, 1.20 GiB in bucket `kroq`. That's the four `side.m4a` files (re-uploaded as `Content-Type: audio/mp4`, because rclone had guessed `audio/mp4a-latm`), the images, and the four FLAC masters under `masters/kroq-<side>.flac`, which nothing links to.
+- Fixed Joel's rclone config: it held the pasted `rclone config create` command rather than an INI section. I rewrote it as an `[r2]` section with the same values; the original is kept as `rclone.conf.pasted-command.bak` (mode 600).
+- Live checks:
+  - R2 answers range requests with 206 and `accept-ranges: bytes`.
+  - The page served by `hugo server` played `t1a` from R2; a fresh load of `#t2b/6` seeked to 567 s (Mexican Radio) with its art.
+  - After the deploy: `j15r.com` returns 200 with `x-robots-tag: noindex, nofollow, noarchive` and `referrer-policy: no-referrer`; `robots.txt` doesn't mention `/m/`.
+- j15r `main`, fast-forwarded and pushed: ef5fa67..262cc72.
